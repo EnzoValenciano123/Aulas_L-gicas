@@ -1,0 +1,6 @@
+num1 = int(input('Digite um número: '))
+num2 = int(input('Digite outro número: '))
+num3 = float(input('Digite um número real: '))
+a = (num1 * 2) + (num2 / 2)
+b = (num1 * 3) + (num3 ** 2)
+print(f'Os valores ficaram {a} e {b}')
